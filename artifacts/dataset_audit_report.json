@@ -1,0 +1,224 @@
+{
+  "file_name": "sleep_deprivation_openml_46754.csv",
+  "n_rows": 60,
+  "n_cols": 14,
+  "columns": [
+    "Participant_ID",
+    "Sleep_Hours",
+    "Sleep_Quality_Score",
+    "Daytime_Sleepiness",
+    "Stroop_Task_Reaction_Time",
+    "N_Back_Accuracy",
+    "Emotion_Regulation_Score",
+    "PVT_Reaction_Time",
+    "Age",
+    "Gender",
+    "BMI",
+    "Caffeine_Intake",
+    "Physical_Activity_Level",
+    "Stress_Level"
+  ],
+  "dtypes": {
+    "Participant_ID": "str",
+    "Sleep_Hours": "float64",
+    "Sleep_Quality_Score": "int64",
+    "Daytime_Sleepiness": "int64",
+    "Stroop_Task_Reaction_Time": "float64",
+    "N_Back_Accuracy": "float64",
+    "Emotion_Regulation_Score": "int64",
+    "PVT_Reaction_Time": "float64",
+    "Age": "int64",
+    "Gender": "str",
+    "BMI": "float64",
+    "Caffeine_Intake": "int64",
+    "Physical_Activity_Level": "int64",
+    "Stress_Level": "int64"
+  },
+  "missing_values": {
+    "Participant_ID": 0,
+    "Sleep_Hours": 0,
+    "Sleep_Quality_Score": 0,
+    "Daytime_Sleepiness": 0,
+    "Stroop_Task_Reaction_Time": 0,
+    "N_Back_Accuracy": 0,
+    "Emotion_Regulation_Score": 0,
+    "PVT_Reaction_Time": 0,
+    "Age": 0,
+    "Gender": 0,
+    "BMI": 0,
+    "Caffeine_Intake": 0,
+    "Physical_Activity_Level": 0,
+    "Stress_Level": 0
+  },
+  "duplicate_rows": 0,
+  "numeric_summary": {
+    "Sleep_Hours": {
+      "min": 3.12,
+      "max": 8.82,
+      "mean": 5.8054999999999986,
+      "median": 5.6899999999999995,
+      "std": 1.8323574007457706
+    },
+    "Sleep_Quality_Score": {
+      "min": 0.0,
+      "max": 20.0,
+      "mean": 8.316666666666666,
+      "median": 8.0,
+      "std": 5.637320155097939
+    },
+    "Daytime_Sleepiness": {
+      "min": 0.0,
+      "max": 24.0,
+      "mean": 12.0,
+      "median": 11.5,
+      "std": 7.577844602098892
+    },
+    "Stroop_Task_Reaction_Time": {
+      "min": 1.6,
+      "max": 4.49,
+      "mean": 3.2449999999999997,
+      "median": 3.26,
+      "std": 0.8273676861804511
+    },
+    "N_Back_Accuracy": {
+      "min": 50.9,
+      "max": 99.73,
+      "mean": 75.00583333333334,
+      "median": 74.27000000000001,
+      "std": 13.671457002891861
+    },
+    "Emotion_Regulation_Score": {
+      "min": 10.0,
+      "max": 67.0,
+      "mean": 38.15,
+      "median": 37.0,
+      "std": 17.13339983279759
+    },
+    "PVT_Reaction_Time": {
+      "min": 201.56,
+      "max": 494.55,
+      "mean": 332.539,
+      "median": 327.21000000000004,
+      "std": 87.80028838028392
+    },
+    "Age": {
+      "min": 18.0,
+      "max": 43.0,
+      "mean": 29.516666666666666,
+      "median": 28.5,
+      "std": 8.168753336553033
+    },
+    "BMI": {
+      "min": 18.74,
+      "max": 34.93,
+      "mean": 27.329333333333334,
+      "median": 27.365000000000002,
+      "std": 4.541382178411708
+    },
+    "Caffeine_Intake": {
+      "min": 0.0,
+      "max": 5.0,
+      "mean": 2.3833333333333333,
+      "median": 2.5,
+      "std": 1.688361623512988
+    },
+    "Physical_Activity_Level": {
+      "min": 0.0,
+      "max": 10.0,
+      "mean": 4.116666666666666,
+      "median": 4.0,
+      "std": 3.108717467668188
+    },
+    "Stress_Level": {
+      "min": 0.0,
+      "max": 40.0,
+      "mean": 17.866666666666667,
+      "median": 17.5,
+      "std": 11.015346254537105
+    }
+  },
+  "categorical_summary": {
+    "Participant_ID": {
+      "n_unique": 60,
+      "distribution": {
+        "P1": 1,
+        "P2": 1,
+        "P3": 1,
+        "P4": 1,
+        "P5": 1,
+        "P6": 1,
+        "P7": 1,
+        "P8": 1,
+        "P9": 1,
+        "P10": 1,
+        "P11": 1,
+        "P12": 1,
+        "P13": 1,
+        "P14": 1,
+        "P15": 1,
+        "P16": 1,
+        "P17": 1,
+        "P18": 1,
+        "P19": 1,
+        "P20": 1,
+        "P21": 1,
+        "P22": 1,
+        "P23": 1,
+        "P24": 1,
+        "P25": 1,
+        "P26": 1,
+        "P27": 1,
+        "P28": 1,
+        "P29": 1,
+        "P30": 1,
+        "P31": 1,
+        "P32": 1,
+        "P33": 1,
+        "P34": 1,
+        "P35": 1,
+        "P36": 1,
+        "P37": 1,
+        "P38": 1,
+        "P39": 1,
+        "P40": 1,
+        "P41": 1,
+        "P42": 1,
+        "P43": 1,
+        "P44": 1,
+        "P45": 1,
+        "P46": 1,
+        "P47": 1,
+        "P48": 1,
+        "P49": 1,
+        "P50": 1,
+        "P51": 1,
+        "P52": 1,
+        "P53": 1,
+        "P54": 1,
+        "P55": 1,
+        "P56": 1,
+        "P57": 1,
+        "P58": 1,
+        "P59": 1,
+        "P60": 1
+      }
+    },
+    "Gender": {
+      "n_unique": 2,
+      "distribution": {
+        "Male": 37,
+        "Female": 23
+      }
+    }
+  },
+  "outliers_iqr": {},
+  "plausibility_flags": [],
+  "identifier_leakage_notes": [
+    "'Participant_ID' ditemukan (60 nilai unik dari 60 baris). Wajib dikecualikan dari fitur model ML."
+  ],
+  "missing_documented_columns": [],
+  "extra_columns": [],
+  "warnings": [
+    "Ukuran sampel kecil (60 baris). Risiko overfitting tinggi; gunakan cross-validation dan hindari klaim generalisasi kuat."
+  ]
+}

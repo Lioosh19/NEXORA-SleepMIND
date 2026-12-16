@@ -1,0 +1,305 @@
+{
+  "eda": {
+    "n_rows": 60,
+    "correlation_matrix": {
+      "Sleep_Hours": {
+        "Sleep_Hours": 1.0,
+        "Sleep_Quality_Score": 0.0139,
+        "Daytime_Sleepiness": 0.1319,
+        "Stroop_Task_Reaction_Time": 0.0562,
+        "N_Back_Accuracy": -0.1104,
+        "Emotion_Regulation_Score": -0.1786,
+        "PVT_Reaction_Time": -0.1742,
+        "Age": 0.0441,
+        "BMI": -0.0346,
+        "Caffeine_Intake": -0.0365,
+        "Physical_Activity_Level": 0.1531,
+        "Stress_Level": -0.0206
+      },
+      "Sleep_Quality_Score": {
+        "Sleep_Hours": 0.0139,
+        "Sleep_Quality_Score": 1.0,
+        "Daytime_Sleepiness": 0.0246,
+        "Stroop_Task_Reaction_Time": 0.08,
+        "N_Back_Accuracy": -0.09,
+        "Emotion_Regulation_Score": 0.1527,
+        "PVT_Reaction_Time": -0.1316,
+        "Age": -0.1376,
+        "BMI": 0.2038,
+        "Caffeine_Intake": -0.0628,
+        "Physical_Activity_Level": -0.0196,
+        "Stress_Level": 0.1898
+      },
+      "Daytime_Sleepiness": {
+        "Sleep_Hours": 0.1319,
+        "Sleep_Quality_Score": 0.0246,
+        "Daytime_Sleepiness": 1.0,
+        "Stroop_Task_Reaction_Time": 0.1873,
+        "N_Back_Accuracy": -0.014,
+        "Emotion_Regulation_Score": 0.0343,
+        "PVT_Reaction_Time": -0.0349,
+        "Age": -0.0586,
+        "BMI": -0.0105,
+        "Caffeine_Intake": 0.0477,
+        "Physical_Activity_Level": -0.0302,
+        "Stress_Level": -0.1655
+      },
+      "Stroop_Task_Reaction_Time": {
+        "Sleep_Hours": 0.0562,
+        "Sleep_Quality_Score": 0.08,
+        "Daytime_Sleepiness": 0.1873,
+        "Stroop_Task_Reaction_Time": 1.0,
+        "N_Back_Accuracy": 0.0125,
+        "Emotion_Regulation_Score": 0.1945,
+        "PVT_Reaction_Time": 0.0908,
+        "Age": 0.0771,
+        "BMI": 0.086,
+        "Caffeine_Intake": -0.0283,
+        "Physical_Activity_Level": 0.0126,
+        "Stress_Level": -0.0485
+      },
+      "N_Back_Accuracy": {
+        "Sleep_Hours": -0.1104,
+        "Sleep_Quality_Score": -0.09,
+        "Daytime_Sleepiness": -0.014,
+        "Stroop_Task_Reaction_Time": 0.0125,
+        "N_Back_Accuracy": 1.0,
+        "Emotion_Regulation_Score": -0.1439,
+        "PVT_Reaction_Time": 0.1047,
+        "Age": -0.0131,
+        "BMI": 0.0718,
+        "Caffeine_Intake": -0.1872,
+        "Physical_Activity_Level": -0.1784,
+        "Stress_Level": -0.1234
+      },
+      "Emotion_Regulation_Score": {
+        "Sleep_Hours": -0.1786,
+        "Sleep_Quality_Score": 0.1527,
+        "Daytime_Sleepiness": 0.0343,
+        "Stroop_Task_Reaction_Time": 0.1945,
+        "N_Back_Accuracy": -0.1439,
+        "Emotion_Regulation_Score": 1.0,
+        "PVT_Reaction_Time": -0.0507,
+        "Age": 0.1613,
+        "BMI": 0.0425,
+        "Caffeine_Intake": 0.1907,
+        "Physical_Activity_Level": -0.0691,
+        "Stress_Level": -0.148
+      },
+      "PVT_Reaction_Time": {
+        "Sleep_Hours": -0.1742,
+        "Sleep_Quality_Score": -0.1316,
+        "Daytime_Sleepiness": -0.0349,
+        "Stroop_Task_Reaction_Time": 0.0908,
+        "N_Back_Accuracy": 0.1047,
+        "Emotion_Regulation_Score": -0.0507,
+        "PVT_Reaction_Time": 1.0,
+        "Age": 0.0036,
+        "BMI": -0.1484,
+        "Caffeine_Intake": -0.0449,
+        "Physical_Activity_Level": -0.2243,
+        "Stress_Level": -0.1178
+      },
+      "Age": {
+        "Sleep_Hours": 0.0441,
+        "Sleep_Quality_Score": -0.1376,
+        "Daytime_Sleepiness": -0.0586,
+        "Stroop_Task_Reaction_Time": 0.0771,
+        "N_Back_Accuracy": -0.0131,
+        "Emotion_Regulation_Score": 0.1613,
+        "PVT_Reaction_Time": 0.0036,
+        "Age": 1.0,
+        "BMI": 0.0247,
+        "Caffeine_Intake": -0.0539,
+        "Physical_Activity_Level": -0.0865,
+        "Stress_Level": 0.0456
+      },
+      "BMI": {
+        "Sleep_Hours": -0.0346,
+        "Sleep_Quality_Score": 0.2038,
+        "Daytime_Sleepiness": -0.0105,
+        "Stroop_Task_Reaction_Time": 0.086,
+        "N_Back_Accuracy": 0.0718,
+        "Emotion_Regulation_Score": 0.0425,
+        "PVT_Reaction_Time": -0.1484,
+        "Age": 0.0247,
+        "BMI": 1.0,
+        "Caffeine_Intake": -0.0405,
+        "Physical_Activity_Level": 0.0196,
+        "Stress_Level": 0.1753
+      },
+      "Caffeine_Intake": {
+        "Sleep_Hours": -0.0365,
+        "Sleep_Quality_Score": -0.0628,
+        "Daytime_Sleepiness": 0.0477,
+        "Stroop_Task_Reaction_Time": -0.0283,
+        "N_Back_Accuracy": -0.1872,
+        "Emotion_Regulation_Score": 0.1907,
+        "PVT_Reaction_Time": -0.0449,
+        "Age": -0.0539,
+        "BMI": -0.0405,
+        "Caffeine_Intake": 1.0,
+        "Physical_Activity_Level": 0.0075,
+        "Stress_Level": -0.0209
+      },
+      "Physical_Activity_Level": {
+        "Sleep_Hours": 0.1531,
+        "Sleep_Quality_Score": -0.0196,
+        "Daytime_Sleepiness": -0.0302,
+        "Stroop_Task_Reaction_Time": 0.0126,
+        "N_Back_Accuracy": -0.1784,
+        "Emotion_Regulation_Score": -0.0691,
+        "PVT_Reaction_Time": -0.2243,
+        "Age": -0.0865,
+        "BMI": 0.0196,
+        "Caffeine_Intake": 0.0075,
+        "Physical_Activity_Level": 1.0,
+        "Stress_Level": 0.041
+      },
+      "Stress_Level": {
+        "Sleep_Hours": -0.0206,
+        "Sleep_Quality_Score": 0.1898,
+        "Daytime_Sleepiness": -0.1655,
+        "Stroop_Task_Reaction_Time": -0.0485,
+        "N_Back_Accuracy": -0.1234,
+        "Emotion_Regulation_Score": -0.148,
+        "PVT_Reaction_Time": -0.1178,
+        "Age": 0.0456,
+        "BMI": 0.1753,
+        "Caffeine_Intake": -0.0209,
+        "Physical_Activity_Level": 0.041,
+        "Stress_Level": 1.0
+      }
+    },
+    "target_correlations": {
+      "N_Back_Accuracy": {
+        "Caffeine_Intake": -0.1872,
+        "Physical_Activity_Level": -0.1784,
+        "Emotion_Regulation_Score": -0.1439,
+        "Stress_Level": -0.1234,
+        "Sleep_Hours": -0.1104,
+        "Sleep_Quality_Score": -0.09,
+        "BMI": 0.0718,
+        "Daytime_Sleepiness": -0.014,
+        "Age": -0.0131
+      },
+      "Stroop_Task_Reaction_Time": {
+        "Emotion_Regulation_Score": 0.1945,
+        "Daytime_Sleepiness": 0.1873,
+        "BMI": 0.086,
+        "Sleep_Quality_Score": 0.08,
+        "Age": 0.0771,
+        "Sleep_Hours": 0.0562,
+        "Stress_Level": -0.0485,
+        "Caffeine_Intake": -0.0283,
+        "Physical_Activity_Level": 0.0126
+      },
+      "PVT_Reaction_Time": {
+        "Physical_Activity_Level": -0.2243,
+        "Sleep_Hours": -0.1742,
+        "BMI": -0.1484,
+        "Sleep_Quality_Score": -0.1316,
+        "Stress_Level": -0.1178,
+        "Emotion_Regulation_Score": -0.0507,
+        "Caffeine_Intake": -0.0449,
+        "Daytime_Sleepiness": -0.0349,
+        "Age": 0.0036
+      }
+    },
+    "sleep_internal_correlations": {
+      "Sleep_Hours_vs_Sleep_Quality_Score": 0.0139,
+      "Sleep_Hours_vs_Daytime_Sleepiness": 0.1319,
+      "Sleep_Quality_Score_vs_Daytime_Sleepiness": 0.0246
+    },
+    "gender_group_means": {
+      "Female": {
+        "N_Back_Accuracy": 78.7052,
+        "Stroop_Task_Reaction_Time": 3.2383,
+        "PVT_Reaction_Time": 341.4461,
+        "Sleep_Hours": 5.5687,
+        "Sleep_Quality_Score": 8.0,
+        "Daytime_Sleepiness": 10.3043
+      },
+      "Male": {
+        "N_Back_Accuracy": 72.7062,
+        "Stroop_Task_Reaction_Time": 3.2492,
+        "PVT_Reaction_Time": 327.0022,
+        "Sleep_Hours": 5.9527,
+        "Sleep_Quality_Score": 8.5135,
+        "Daytime_Sleepiness": 13.0541
+      }
+    },
+    "notes": [
+      "Korelasi Pearson hanya mengukur asosiasi linear dan tidak membuktikan sebab-akibat.",
+      "Dengan n=60, korelasi kecil (|r| < 0.25) berada di sekitar batas noise sampel."
+    ]
+  },
+  "target_benchmark": {
+    "N_Back_Accuracy": {
+      "DummyMean": {
+        "mae_mean": 11.623,
+        "rmse_mean": 13.5567,
+        "r2_mean": -0.1119
+      },
+      "LinearRegression": {
+        "mae_mean": 12.7471,
+        "rmse_mean": 14.8117,
+        "r2_mean": -0.3577
+      },
+      "Ridge(alpha=10)": {
+        "mae_mean": 12.5039,
+        "rmse_mean": 14.3299,
+        "r2_mean": -0.2641
+      },
+      "RandomForest(max_depth=3)": {
+        "mae_mean": 13.2125,
+        "rmse_mean": 15.149,
+        "r2_mean": -0.3988
+      }
+    },
+    "Stroop_Task_Reaction_Time": {
+      "DummyMean": {
+        "mae_mean": 0.7296,
+        "rmse_mean": 0.8358,
+        "r2_mean": -0.1456
+      },
+      "LinearRegression": {
+        "mae_mean": 0.7301,
+        "rmse_mean": 0.8526,
+        "r2_mean": -0.1978
+      },
+      "Ridge(alpha=10)": {
+        "mae_mean": 0.7277,
+        "rmse_mean": 0.8423,
+        "r2_mean": -0.1659
+      },
+      "RandomForest(max_depth=3)": {
+        "mae_mean": 0.7458,
+        "rmse_mean": 0.8439,
+        "r2_mean": -0.1713
+      }
+    },
+    "PVT_Reaction_Time": {
+      "DummyMean": {
+        "mae_mean": 74.6501,
+        "rmse_mean": 87.1535,
+        "r2_mean": -0.0586
+      },
+      "LinearRegression": {
+        "mae_mean": 87.7634,
+        "rmse_mean": 102.164,
+        "r2_mean": -0.4482
+      },
+      "Ridge(alpha=10)": {
+        "mae_mean": 83.5811,
+        "rmse_mean": 97.7329,
+        "r2_mean": -0.3264
+      },
+      "RandomForest(max_depth=3)": {
+        "mae_mean": 80.5931,
+        "rmse_mean": 94.713,
+        "r2_mean": -0.2633
+      }
+    }
+  }
+}
